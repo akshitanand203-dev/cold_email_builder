@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cold-email-builder
+    plan: free
+    region: singapore
+    env: docker
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    healthCheckPath: /
