@@ -1,38 +1,72 @@
-
-<!doctype html>
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cold Email Builder</title>
     <link rel="stylesheet" href="/static/styles.css" />
+    <style>
+      footer {
+        margin: 24px auto 16px;
+        max-width: 980px;
+        padding: 0 16px;
+        text-align: center;
+        font-size: 14px;
+        color: #6b7280;
+      }
+      footer a {
+        color: #111827;
+        text-decoration: none;
+        font-weight: 500;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+      .heart {
+        color: #ef4444;
+      }
+    </style>
   </head>
   <body>
     <div class="container">
       <h1>Cold Email Builder</h1>
-      <p class="subtitle">Generate tailored, ready-to-send outreach in seconds.</p>
+      <p class="subtitle">
+        Generate tailored, ready-to-send outreach in seconds.
+      </p>
 
       <form id="emailForm">
         <div class="grid">
-          <label>Company
+          <label
+            >Company
             <input name="company" placeholder="e.g., Maruti Suzuki" />
           </label>
-          <label>Role
+          <label
+            >Role
             <input name="role" value="Data Scientist" />
           </label>
-          <label>Recipient name
+          <label
+            >Recipient name
             <input name="recipient_name" placeholder="e.g., Pritam" />
           </label>
-          <label>Recipient title
-            <input name="recipient_title" placeholder="e.g., Assistant Manager" />
+          <label
+            >Recipient title
+            <input
+              name="recipient_title"
+              placeholder="e.g., Assistant Manager"
+            />
           </label>
-          <label class="full">What about the company excites you?
-            <input name="company_focus" placeholder="e.g., analytics COE, connected vehicles, RAG" />
+          <label class="full"
+            >What about the company excites you?
+            <input
+              name="company_focus"
+              placeholder="e.g., analytics COE, connected vehicles, RAG"
+            />
           </label>
         </div>
 
         <div class="grid">
-          <label> Tone
+          <label>
+            Tone
             <select name="tone">
               <option value="formal">Formal</option>
               <option value="neutral" selected>Neutral</option>
@@ -40,14 +74,16 @@
               <option value="bold">Bold</option>
             </select>
           </label>
-          <label> Opener
+          <label>
+            Opener
             <select name="opener_type">
               <option value="contextual" selected>Contextual</option>
               <option value="impact">Impact-first</option>
               <option value="referral">Referral</option>
             </select>
           </label>
-          <label> Template
+          <label>
+            Template
             <select name="template">
               <option value="data_scientist" selected>Data Scientist</option>
               <option value="ml_engineer">ML Engineer</option>
@@ -57,18 +93,27 @@
           </label>
         </div>
 
-        <label class="full">Achievements (one per line)
-          <textarea name="achievements" rows="4" placeholder="Built GPT-4-powered NIC Code Finder...&#10;Trained CNN-based CAPTCHA model...&#10;Shipped LangChain + Flask SQL chatbot..."></textarea>
+        <label class="full"
+          >Achievements (one per line)
+          <textarea
+            name="achievements"
+            rows="4"
+            placeholder="Built GPT-4-powered NIC Code Finder...
+Trained CNN-based CAPTCHA model...
+Shipped LangChain + Flask SQL chatbot..."
+          ></textarea>
         </label>
 
         <div class="grid">
-          <label> Bulleted achievements
+          <label>
+            Bulleted achievements
             <select name="bulleted_achievements">
               <option value="true" selected>Yes</option>
               <option value="false">No</option>
             </select>
           </label>
-          <label> Call-to-Action
+          <label>
+            Call-to-Action
             <select name="cta">
               <option value="light">Light</option>
               <option value="standard" selected>Standard</option>
@@ -78,45 +123,60 @@
         </div>
 
         <div class="grid">
-          <label> Add P.S.
+          <label>
+            Add P.S.
             <select name="add_ps">
               <option value="false" selected>No</option>
               <option value="true">Yes</option>
             </select>
           </label>
-          <label> P.S. Text
-            <input name="ps_text" value="Happy to share a brief Loom demo if useful." />
+          <label>
+            P.S. Text
+            <input
+              name="ps_text"
+              value="Happy to share a brief Loom demo if useful."
+            />
           </label>
         </div>
 
         <h3>Sender</h3>
         <div class="grid">
-          <label>Your name
+          <label
+            >Your name
             <input name="sender_name" value="Akshit Anand" />
           </label>
-          <label>Phone
-            <input name="phone" value="+91 9205545406" />
+          <label
+            >Phone
+            <input name="phone" value="+91 XXXXXXXXXXX" />
           </label>
-          <label>Include email in signature
+          <label
+            >Include email in signature
             <select name="include_email">
               <option value="false" selected>No</option>
               <option value="true">Yes</option>
             </select>
           </label>
-          <label>Email
+          <label
+            >Email
             <input name="sender_email" placeholder="you@domain.com" />
           </label>
-          <label>Include GitHub/LinkedIn
+          <label
+            >Include GitHub/LinkedIn
             <select name="include_links">
               <option value="false" selected>No</option>
               <option value="true">Yes</option>
             </select>
           </label>
-          <label>GitHub
+          <label
+            >GitHub
             <input name="github" value="https://github.com/akanand03" />
           </label>
-          <label>LinkedIn
-            <input name="linkedin" value="https://linkedin.com/in/akshit-anand" />
+          <label
+            >LinkedIn
+            <input
+              name="linkedin"
+              value="https://linkedin.com/in/akshit-anand"
+            />
           </label>
         </div>
 
@@ -135,74 +195,98 @@
       </div>
     </div>
 
+    <!-- Footer -->
+    <footer>
+      Made with <span class="heart">❤️</span> by <strong>Akshit Anand</strong> —
+      <a
+        href="https://linkedin.com/in/akshit-anand"
+        target="_blank"
+        rel="noopener"
+        >Connect with me</a
+      >
+      &nbsp;|&nbsp;
+      <a href="https://github.com/akanand03" target="_blank" rel="noopener"
+        >GitHub</a
+      >
+    </footer>
+
     <script>
-      const form = document.getElementById('emailForm');
-      const result = document.getElementById('result');
-      const subjectsUl = document.getElementById('subjects');
-      const bodyEl = document.getElementById('body');
-      const copyBtn = document.getElementById('copy');
-      const downloadBtn = document.getElementById('download');
+      const form = document.getElementById("emailForm");
+      const result = document.getElementById("result");
+      const subjectsUl = document.getElementById("subjects");
+      const bodyEl = document.getElementById("body");
+      const copyBtn = document.getElementById("copy");
+      const downloadBtn = document.getElementById("download");
 
       function formToPayload(fd) {
-        const achievementsRaw = (fd.get('achievements') || '').toString().split('\n').map(s => s.trim()).filter(Boolean);
+        const achievementsRaw = (fd.get("achievements") || "")
+          .toString()
+          .split("\n")
+          .map((s) => s.trim())
+          .filter(Boolean);
+
         return {
-          company: fd.get('company') || '',
-          role: fd.get('role') || 'Data Scientist',
-          recipient_name: fd.get('recipient_name') || '',
-          recipient_title: fd.get('recipient_title') || '',
-          company_focus: fd.get('company_focus') || '',
-          opener_type: fd.get('opener_type') || 'contextual',
-          tone: fd.get('tone') || 'neutral',
-          template: fd.get('template') || 'data_scientist',
+          company: fd.get("company") || "",
+          role: fd.get("role") || "Data Scientist",
+          recipient_name: fd.get("recipient_name") || "",
+          recipient_title: fd.get("recipient_title") || "",
+          company_focus: fd.get("company_focus") || "",
+          opener_type: fd.get("opener_type") || "contextual",
+          tone: fd.get("tone") || "neutral",
+          template: fd.get("template") || "data_scientist",
           achievements: achievementsRaw,
-          bulleted_achievements: (fd.get('bulleted_achievements') || 'true') === 'true',
-          cta: fd.get('cta') || 'standard',
-          add_ps: (fd.get('add_ps') || 'false') === 'true',
-          ps_text: fd.get('ps_text') || 'Happy to share a brief Loom demo if useful.',
-          sender_name: fd.get('sender_name') || '',
-          phone: fd.get('phone') || '',
-          include_links: (fd.get('include_links') || 'false') === 'true',
-          github: fd.get('github') || '',
-          linkedin: fd.get('linkedin') || '',
-          include_email: (fd.get('include_email') || 'false') === 'true',
-          sender_email: fd.get('sender_email') || '',
+          bulleted_achievements:
+            (fd.get("bulleted_achievements") || "true") === "true",
+          cta: fd.get("cta") || "standard",
+          add_ps: (fd.get("add_ps") || "false") === "true",
+          ps_text:
+            fd.get("ps_text") || "Happy to share a brief Loom demo if useful.",
+          sender_name: fd.get("sender_name") || "",
+          phone: fd.get("phone") || "",
+          include_links: (fd.get("include_links") || "false") === "true",
+          github: fd.get("github") || "",
+          linkedin: fd.get("linkedin") || "",
+          include_email: (fd.get("include_email") || "false") === "true",
+          sender_email: fd.get("sender_email") || "",
         };
       }
 
-      form.addEventListener('submit', async (e) => {
+      form.addEventListener("submit", async (e) => {
         e.preventDefault();
         const fd = new FormData(form);
         const payload = formToPayload(fd);
 
-        const res = await fetch('/generate', {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify(payload)
+        const res = await fetch("/generate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
         });
         const data = await res.json();
 
-        subjectsUl.innerHTML = '';
-        data.subjects.forEach(s => {
-          const li = document.createElement('li');
+        subjectsUl.innerHTML = "";
+        data.subjects.forEach((s) => {
+          const li = document.createElement("li");
           li.textContent = s;
           subjectsUl.appendChild(li);
         });
         bodyEl.value = data.body;
-        result.classList.remove('hidden');
-        result.scrollIntoView({ behavior: 'smooth' });
+        result.classList.remove("hidden");
+        result.scrollIntoView({ behavior: "smooth" });
       });
 
-      copyBtn.addEventListener('click', async () => {
+      copyBtn.addEventListener("click", async () => {
         await navigator.clipboard.writeText(bodyEl.value);
-        alert('Copied!');
+        alert("Copied!");
       });
 
-      downloadBtn.addEventListener('click', () => {
-        const blob = new Blob([bodyEl.value], { type: 'text/plain;charset=utf-8' });
+      downloadBtn.addEventListener("click", () => {
+        const blob = new Blob([bodyEl.value], {
+          type: "text/plain;charset=utf-8",
+        });
         const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
+        const a = document.createElement("a");
         a.href = url;
-        a.download = 'cold-email.txt';
+        a.download = "cold-email.txt";
         a.click();
         URL.revokeObjectURL(url);
       });
